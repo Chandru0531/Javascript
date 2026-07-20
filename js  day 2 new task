@@ -1,0 +1,207 @@
+// Task 1 
+let employeeName = "chandru";
+let employeeId = "1001";
+let employeeDepartment = "engineering";
+let employeeSalary = 50000;
+let isPermanentEmployee = true;
+
+console.log("Name :", employeeName);
+console.log("Employee ID :", employeeId);
+console.log("Department :", employeeDepartment);
+console.log("Salary :", employeeSalary);
+console.log("Permanent :", isPermanentEmployee);
+
+
+// Task 2 
+let student = {
+  name: "chandru",
+  age: 20,
+  course: "JavaScript",
+  college: "AAIST College",
+  passed: true
+};
+
+console.log("Student Name :", student.name);
+console.log("Course :", student.course);
+console.log("Passed Status :", student.passed);
+
+
+// Task 3 
+let shoppingCart = ["Milk", "Rice", "Oil", "Sugar", "Soap"];
+
+console.log(shoppingCart[0]);
+console.log(shoppingCart[2]);
+console.log(shoppingCart[shoppingCart.length - 1]);
+console.log(shoppingCart.length);
+
+
+// Task 4 
+let companyEmployee = {
+  name: "chandru",
+  designation: "Web Developer",
+  salary: 50000,
+  skills: ["HTML", "CSS", "JavaScript"]
+};
+
+console.log("Employee Name :", companyEmployee.name);
+console.log("Designation :", companyEmployee.designation);
+console.log("Second Skill :", companyEmployee.skills[1]);
+
+
+// Task 5 
+let basicSalary = 50000;
+let salaryBonus = 5000;
+let totalSalary = basicSalary + salaryBonus;
+
+console.log("Total Salary :", totalSalary);
+
+
+// Task 6 
+let productPrice = 1500;
+let gstPercentage = 10;
+let gstAmount = (productPrice * gstPercentage) / 100;
+let finalGstAmount = productPrice + gstAmount;
+
+console.log("GST Amount :", gstAmount);
+console.log("Final Amount :", finalGstAmount);
+
+
+// Task 7 
+let checkNumber = 20;
+let numberResult = checkNumber % 2 === 0 ? "Even Number" : "Odd Number";
+
+console.log(numberResult);
+
+
+// Task 8 
+let loginUsername = "chintu";
+let loginPassword = "12345678";
+
+if (loginUsername === "chintu" && loginPassword === "12345678") {
+  console.log("Login Success");
+} else {
+  console.log("Invalid Credentials");
+}
+
+
+// Task 9  
+let voterAge = 27;
+let votingResult = voterAge >= 18 ? "Eligible for Vote" : "Not Eligible";
+
+console.log(votingResult);
+
+
+// Task 10 
+let monthlySalary = 50000;
+let workExperience = 3;
+let emiResult =
+  monthlySalary > 30000 && workExperience >= 2 ? "Eligible" : "Not Eligible";
+
+console.log(emiResult);
+
+
+// Task 11 
+let discountPrice = 2000;
+let discountPercentage = 10;
+let discountAmount = (discountPrice * discountPercentage) / 100;
+let discountedFinalPrice = discountPrice - discountAmount;
+
+console.log("Discount Amount :", discountAmount);
+console.log("Final Price :", discountedFinalPrice);
+
+
+// Task 12 
+let registeredUserName = "chandru";
+let registeredEmail = "chandru@gmail.com";
+let registeredPhone = "9876543210";
+let registeredCity = "Chennai";
+
+console.log("----- User Details -----");
+console.log("Name :", registeredUserName);
+console.log("Email :", registeredEmail);
+console.log("Phone :", registeredPhone);
+console.log("City :", registeredCity);
+
+
+// Task 13 
+let socialProfile = {
+  username: "cry__531",
+  followers: 10000,
+  following: 2,
+  posts: 75,
+  verified: true
+};
+
+console.log("Username :", socialProfile.username);
+console.log("Followers :", socialProfile.followers);
+console.log("Verified Status :", socialProfile.verified);
+
+
+// Task 14
+let restaurantMenu = ["Fish Biryani", "Chicken 65", "Chicken Biryani", "Non-Veg Meals", "Parotta"];
+
+console.log("Second Item :", restaurantMenu[1]);
+console.log("Fourth Item :", restaurantMenu[3]);
+console.log("Last Item :", restaurantMenu[restaurantMenu.length - 1]);
+
+
+// Task 15 
+let accountBalance = 10000;
+let withdrawalAmount = 2000;
+let remainingBalance = accountBalance - withdrawalAmount;
+
+console.log("Remaining Balance :", remainingBalance);
+
+
+// Task 16 
+let mobilePrice = 150000;
+let exchangeAmount = 50000;
+let couponAmount = 5000;
+let mobileFinalAmount = mobilePrice - exchangeAmount - couponAmount;
+
+console.log("Final Amount :", mobileFinalAmount);
+
+
+// Task 17 
+let promotionExperience = 5;
+let performanceStatus = true;
+
+if (promotionExperience >= 5 && performanceStatus === true) {
+  console.log("Promotion Approved");
+} else {
+  console.log("Promotion Pending");
+}
+
+
+// Task 18 
+let ticketPrice = 190;
+let peopleCount =3;
+let movieTotalAmount = ticketPrice * peopleCount;
+
+console.log("Total Amount :", movieTotalAmount);
+
+
+// Task 19
+let temperatureValue = 29;
+let weatherResult = temperatureValue > 27 ? "Hot Day" : "Normal Weather";
+
+console.log(weatherResult);
+
+
+// Task 20 
+let hrEmployee = {
+  empCode: "101",
+  name: "chandru",
+  department: "Web Development",
+  designation: "Associate Software Engineer",
+  salary: 50000,
+  skills: ["HTML", "CSS", "JavaScript", "React"],
+  permanent: true
+};
+
+console.log("Employee Code :", hrEmployee.empCode);
+console.log("Employee Name :", hrEmployee.name);
+console.log("Department :", hrEmployee.department);
+console.log("Salary :", hrEmployee.salary);
+console.log("Last Skill :", hrEmployee.skills[hrEmployee.skills.length - 1]);
+console.log("Permanent Status :", hrEmployee.permanent);
