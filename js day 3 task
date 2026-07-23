@@ -1,0 +1,422 @@
+// Task 1: Employee Login System 
+let empUser = prompt("Enter username:");
+let empPass = prompt("Enter password:");
+
+if (empUser === "admin" && empPass === "12345") {
+    console.log("Login Successful");
+} else {
+    console.log("Invalid Username or Password");
+}
+
+
+// Task 2: E-Commerce Discount
+
+let purchaseAmt = 6500;
+let discountRate = 0.20;
+let finalAmt;
+
+if (purchaseAmt >= 5000) {
+    finalAmt = purchaseAmt - (purchaseAmt * discountRate);
+    console.log("20% Discount Applied");
+    console.log("Final Amount:", finalAmt);
+} else {
+    finalAmt = purchaseAmt;
+    console.log("No Discount");
+    console.log("Final Amount:", finalAmt);
+}
+
+
+// Task 3: ATM Withdrawal 
+
+let acctBalance = 10000;
+let withdrawAmt = 4000;
+
+if (withdrawAmt <= acctBalance) {
+    acctBalance -= withdrawAmt;
+    console.log("Transaction Success");
+    console.log("Balance:", acctBalance);
+} else {
+    console.log("Insufficient Balance");
+}
+
+
+// Task 4: Student Grade System 
+
+let studentMark = 87;
+
+if (studentMark >= 90) {
+    console.log("Grade A");
+} else if (studentMark >= 80) {
+    console.log("Grade B");
+} else if (studentMark >= 70) {
+    console.log("Grade C");
+} else {
+    console.log("Fail");
+}
+
+
+// Task 5: Traffic Signal 
+
+let trafficLight = "green";
+
+switch (trafficLight) {
+    case "red":
+        console.log("Stop");
+        break;
+    case "yellow":
+        console.log("Ready");
+        break;
+    case "green":
+        console.log("Go");
+        break;
+    default:
+        console.log("Invalid");
+}
+
+
+// Task 6: Online Shopping Delivery Charge 
+
+let orderAmt = 750;
+let deliveryFee;
+
+if (orderAmt >= 1000) {
+    deliveryFee = 0;
+} else {
+    deliveryFee = 80;
+}
+
+let orderTotal = orderAmt + deliveryFee;
+console.log("Order Amount :", orderAmt);
+console.log("Delivery :", deliveryFee);
+console.log("Total :", orderTotal);
+
+
+//Task 7: User Age Verification
+
+let userAge = prompt("Enter your age:");
+userAge = Number(userAge);
+
+if (userAge < 18) {
+    console.log("Not Eligible");
+} else {
+    console.log("Eligible");
+}
+
+
+// Task 8: Find Largest Number 
+
+let numOne = 10;
+let numTwo = 20;
+let numThree = 15;
+let largestNum;
+
+if (numOne >= numTwo && numOne >= numThree) {
+    largestNum = numOne;
+} else if (numTwo >= numOne && numTwo >= numThree) {
+    largestNum = numTwo;
+} else {
+    largestNum = numThree;
+}
+
+console.log("Largest Number:", largestNum);
+
+
+// Task 9: Mobile Password 
+
+let mobilePin = "1234";
+
+if (mobilePin.length === 4) {
+    console.log("Login Success");
+} else {
+    console.log("Invalid PIN");
+}
+
+
+// Task 10: Product Stock 
+
+let itemStock = 0;
+
+if (itemStock === 0) {
+    console.log("Out of Stock");
+} else {
+    console.log("Available");
+}
+
+
+// Task 11: Employee Salary Bonus 
+
+let empSalary = 55000;
+let salaryBonus;
+
+if (empSalary > 50000) {
+    salaryBonus = 10000;
+} else if (empSalary > 30000) {
+    salaryBonus = 5000;
+} else {
+    salaryBonus = 2000;
+}
+
+console.log("Bonus:", salaryBonus);
+
+
+// Task 12: Electricity Bill 
+
+let unitsUsed = 250;
+let billTotal = 0;
+
+if (unitsUsed <= 100) {
+    billTotal = unitsUsed * 2;
+} else if (unitsUsed <= 200) {
+    billTotal = (100 * 2) + ((unitsUsed - 100) * 4);
+} else {
+    billTotal = (100 * 2) + (100 * 4) + ((unitsUsed - 200) * 6);
+}
+
+console.log("Total Bill:", billTotal);
+
+
+// Task 13: Movie Ticket Booking
+
+let visitorAge = 20;
+
+if (visitorAge < 5) {
+    console.log("Free");
+} else if (visitorAge >= 5 && visitorAge <= 18) {
+    console.log("₹100");
+} else {
+    console.log("₹200");
+}
+
+
+// Task 14: Hospital Token System
+
+let patientCategory = "Emergency";
+
+switch (patientCategory) {
+    case "Emergency":
+        console.log("Token 1");
+        break;
+
+    case "Senior Citizen":
+        console.log("Priority");
+        break;
+
+    case "Normal":
+        console.log("Regular Queue");
+        break;
+
+    default:
+        console.log("Invalid Category");
+}
+
+
+// Task 15: Company Attendance
+
+let attendanceStatus = "Present";
+
+if (attendanceStatus === "Present") {
+    console.log("Working");
+} else if (attendanceStatus === "Leave") {
+    console.log("Leave Approved");
+} else if (attendanceStatus === "Absent") {
+    console.log("Salary Deduction");
+} else {
+    console.log("Invalid Status");
+}
+
+
+// Task 16: Grocery Cart Total
+
+let wheatPrice = 500;
+let milkPrice = 300;
+let eggPrice = 250;
+
+let finalBill = wheatPrice + milkPrice + eggPrice;
+
+console.log("Total =", finalBill);
+
+if (finalBill > 1000) {
+    let reducedAmount = finalBill * 0.10;
+    let payableAmount = finalBill - reducedAmount;
+
+    console.log("10% Discount =", reducedAmount);
+    console.log("Amount to Pay =", payableAmount);
+} else {
+    console.log("No Discount");
+}
+
+
+// Task 17: Array Task
+
+let itemList = ["Laptop", "Mouse", "Keyboard", "Monitor"];
+
+for (let count = 0; count < itemList.length; count++) {
+    console.log((count + 1) + " " + itemList[count]);
+}
+
+
+// Task 18: Employee Database
+
+let staffInfo = {
+    employeeName: "Rahul",
+    designation: "Developer",
+    monthlySalary: 50000
+};
+
+for (let details in staffInfo) {
+    console.log(staffInfo[details]);
+}
+
+
+// Task 19: Type Casting
+
+let numericValue = Number("100");
+let booleanValue = Boolean("true");
+let textValue = String(200);
+
+console.log(numericValue);
+console.log(booleanValue);
+console.log(textValue);
+
+
+// Task 20: Banking Menu
+
+let menuChoice = 2;
+
+switch (menuChoice) {
+    case 1:
+        console.log("Deposit");
+        break;
+
+    case 2:
+        console.log("Withdraw");
+        break;
+
+    case 3:
+        console.log("Balance");
+        break;
+
+    case 4:
+        console.log("Exit");
+        break;
+
+    default:
+        console.log("Invalid Option");
+}
+
+
+// ===== Employee Management System  =====
+
+let staffList = [
+  { empName: "Chandru", empRole: "Developer", empSalary: 100000, empAttendance: "Present" },
+  { empName: "Kiruba", empRole: "Designer", empSalary: 45000, empAttendance: "Absent" },
+  { empName: "Sree", empRole: "Manager", empSalary: 70000, empAttendance: "Present" }
+];
+
+let menuOption = 1; // change this value to test different features (1 to 6)
+
+switch (menuOption) {
+
+  // ---------- 1. Add Employee ----------
+  case 1: {
+    let newEmpName = "Sneha";
+    let newEmpRole = "Tester";
+    let newEmpSalary = 40000;
+    let newEmpAttendance = "Present";
+
+    let newEmployee = {
+      empName: newEmpName,
+      empRole: newEmpRole,
+      empSalary: newEmpSalary,
+      empAttendance: newEmpAttendance
+    };
+
+    staffList.push(newEmployee);
+    console.log(`Employee ${newEmployee.empName} added successfully!`);
+    break;
+  }
+
+  //  2. Show Employee Details 
+
+  case 2: {
+    console.log("----- Employee Details -----");
+    for (let singleEmp of staffList) {
+      console.log(`Name: ${singleEmp.empName}, Role: ${singleEmp.empRole}, Salary: ${singleEmp.empSalary}`);
+    }
+    break;
+  }
+
+  // 3. Calculate Bonus 
+
+  case 3: {
+    console.log("----- Bonus Details -----");
+    for (let idx = 0; idx < staffList.length; idx++) {
+      let currentEmp = staffList[idx];
+      let bonusAmount;
+
+      if (currentEmp.empRole === "Manager") {
+        bonusAmount = currentEmp.empSalary * 0.20;
+      } else if (currentEmp.empRole === "Developer") {
+        bonusAmount = currentEmp.empSalary * 0.15;
+      } else {
+        bonusAmount = currentEmp.empSalary * 0.10;
+      }
+
+      console.log(`${currentEmp.empName} (${currentEmp.empRole}) gets bonus: ${bonusAmount}`);
+    }
+    break;
+  }
+
+  // 4. Check Attendance 
+
+  case 4: {
+    console.log("----- Attendance Status -----");
+    for (let empRecord of staffList) {
+      let attendanceResult;
+
+      switch (empRecord.empAttendance) {
+        case "Present":
+          attendanceResult = "Working";
+          break;
+        case "Leave":
+          attendanceResult = "Leave Approved";
+          break;
+        case "Absent":
+          attendanceResult = "Salary Deduction";
+          break;
+        default:
+          attendanceResult = "Unknown Status";
+      }
+
+      console.log(`${empRecord.empName}: ${attendanceResult}`);
+    }
+    break;
+  }
+
+  // 5. Print Salary 
+
+  case 5: {
+    console.log("----- Salary Slip -----");
+    for (let payEmp of staffList) {
+      let slipDetails = "";
+
+      for (let fieldKey in payEmp) {
+        slipDetails += `${fieldKey}: ${payEmp[fieldKey]} | `;
+      }
+
+      console.log(slipDetails);
+    }
+    break;
+  }
+
+  // 6. Exit 
+  
+  case 6: {
+    console.log("Exiting Employee Management System. Goodbye!");
+    break;
+  }
+
+  default: {
+    console.log("Invalid Option Selected.");
+  }
+}
