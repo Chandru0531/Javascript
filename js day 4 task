@@ -1,0 +1,238 @@
+/* ---------- Task 1: Student Registration Form ---------- */
+let stuFullName = "Chandru R";
+let stuAge = 20;
+let stuDept = "Computer Science";
+let stuCgpa = 8.7;
+
+console.log("---- Student Registration ----");
+console.log("Name:", stuFullName);
+console.log("Age:", stuAge);
+console.log("Department:", stuDept);
+console.log("CGPA:", stuCgpa);
+
+
+/* ---------- Task 2: Employee Details ---------- */
+let empRecord = {
+  empCode: "E101",
+  empFullName: "Chandru R",
+  empDept: "HR",
+  empSalary: 45000
+};
+
+console.log("\n---- Employee Details ----");
+console.log("Employee Name:", empRecord.empFullName);
+console.log("Salary:", empRecord.empSalary);
+
+
+/* ---------- Task 3: Shopping Cart ---------- */
+let cartItems = ["Laptop", "Mouse", "Keyboard", "Monitor", "Headset"];
+
+console.log("\n---- Shopping Cart ----");
+console.log("First Product:", cartItems[0]);
+console.log("Last Product:", cartItems[cartItems.length - 1]);
+console.log("Total Number of Products:", cartItems.length);
+
+
+/* ---------- Task 4: Student Marks ---------- */
+let markSubject1 = 78;
+let markSubject2 = 85;
+let markSubject3 = 92;
+let markSubject4 = 67;
+let markSubject5 = 88;
+
+let marksTotal = markSubject1 + markSubject2 + markSubject3 + markSubject4 + markSubject5;
+let marksAverage = marksTotal / 5;
+
+console.log("\n---- Student Marks ----");
+console.log("Total:", marksTotal);
+console.log("Average:", marksAverage);
+
+
+/* ---------- Task 5: Age Checker ---------- */
+let voterAge = 19;
+
+console.log("\n---- Age Checker ----");
+if (voterAge >= 18) {
+  console.log("Eligible to Vote");
+} else {
+  console.log("Not Eligible");
+}
+
+
+/* ---------- Task 6: Login System ---------- */
+let loginUser = "admin";
+let loginPass = "12345";
+
+let inputUser = "admin";
+let inputPass = "12345";
+
+console.log("\n---- Login System ----");
+if (inputUser === loginUser && inputPass === loginPass) {
+  console.log("Login Successful");
+} else {
+  console.log("Invalid Username or Password");
+}
+
+
+/* ---------- Task 7: Calculator ---------- */
+let calcNumA = 24;
+let calcNumB = 5;
+
+let calcAdd = calcNumA + calcNumB;
+let calcSub = calcNumA - calcNumB;
+let calcMul = calcNumA * calcNumB;
+let calcDiv = calcNumA / calcNumB;
+let calcMod = calcNumA % calcNumB;
+
+console.log("\n---- Calculator ----");
+console.log("Addition:", calcAdd);
+console.log("Subtraction:", calcSub);
+console.log("Multiplication:", calcMul);
+console.log("Division:", calcDiv);
+console.log("Modulus:", calcMod);
+
+
+/* ---------- Task 8: Electricity Bill ---------- */
+let elecCustomer = "Chandru R";
+let elecUnits = 250;
+let elecBill;
+
+if (elecUnits <= 100) {
+  elecBill = elecUnits * 2;
+} else if (elecUnits <= 200) {
+  elecBill = 100 * 2 + (elecUnits - 100) * 4;
+} else {
+  elecBill = 100 * 2 + 100 * 4 + (elecUnits - 200) * 6;
+}
+
+console.log("\n---- Electricity Bill ----");
+console.log("Customer Name:", elecCustomer);
+console.log("Units:", elecUnits);
+console.log("Bill Amount:", elecBill);
+
+
+/* ---------- Task 9: Employee Salary ---------- */
+let salBasic = 30000;
+let salBonus = 5000;
+let salGross = salBasic + salBonus;
+
+console.log("\n---- Employee Salary ----");
+console.log("Gross Salary:", salGross);
+
+
+/* ---------- Task 10: Movie Ticket Price ---------- */
+let ticketPrice = 250;
+let ticketCount = 4;
+let ticketTotal = ticketPrice * ticketCount;
+
+console.log("\n---- Movie Ticket Bill ----");
+console.log("Ticket Price:", ticketPrice);
+console.log("Number of Tickets:", ticketCount);
+console.log("Total Amount:", ticketTotal);
+
+
+/* ---------- Task 11: Product Discount ---------- */
+let prodName = "Smartwatch";
+let prodPrice = 6500;
+let prodDiscount;
+let prodFinalPrice;
+
+if (prodPrice > 5000) {
+  prodDiscount = prodPrice * 0.2;
+} else {
+  prodDiscount = prodPrice * 0.1;
+}
+prodFinalPrice = prodPrice - prodDiscount;
+
+console.log("\n---- Product Discount ----");
+console.log("Product Name:", prodName);
+console.log("Original Price:", prodPrice);
+console.log("Discount:", prodDiscount);
+console.log("Final Price:", prodFinalPrice);
+
+
+/* ---------- Task 12: Function Practice ---------- */
+function studentDetails(nameParam, deptParam, cgpaParam) {
+  console.log("\n---- Function: studentDetails ----");
+  console.log("Name:", nameParam);
+  console.log("Department:", deptParam);
+  console.log("CGPA:", cgpaParam);
+}
+
+studentDetails("Kavya Reddy", "Mechanical", 9.1);
+
+
+/* ---------- Task 13: Bank Balance ---------- */
+let bankHolder = "Chandru R";
+let bankBalance = 15000;
+let bankWithdraw = 4000;
+let bankRemaining = bankBalance - bankWithdraw;
+
+console.log("\n---- Bank Balance ----");
+console.log("Account Holder:", bankHolder);
+console.log("Remaining Balance:", bankRemaining);
+
+
+/* ---------- Task 14: Mobile Recharge ---------- */
+let mobileNumber = "9876543210";
+let rechargeAmount = 299;
+
+console.log("\n---- Mobile Recharge ----");
+console.log("Recharge Successful");
+console.log("Mobile Number:", mobileNumber);
+console.log("Recharge Amount:", rechargeAmount);
+
+
+/* ---------- Task 15: Restaurant Bill ---------- */
+let dishName = "Paneer Butter Masala";
+let dishQty = 3;
+let dishPrice = 180;
+let dishTotalBill = dishQty * dishPrice;
+
+console.log("\n---- Restaurant Invoice ----");
+console.log("Food Name:", dishName);
+console.log("Quantity:", dishQty);
+console.log("Price:", dishPrice);
+console.log("Total Bill:", dishTotalBill);
+
+
+/* ==============================================
+   EMPLOYEE MANAGEMENT SYSTEM (Console Based)
+   ============================================== */
+
+let name = "Chandru R";
+let department = "Developer";
+let salary = 100000;
+let bonus = 10000;
+let experience = 2;
+
+let skills = ["HTML", "CSS", "JavaScript"];
+
+let employee = {
+    name: name,
+    department: department,
+    salary: salary
+};
+
+function details() {
+    console.log("Name:", employee.name);
+    console.log("Department:", employee.department);
+    console.log("Salary:", employee.salary);
+    console.log("Skills:", skills);
+}
+
+function totalSalary() {
+    console.log("Total Salary:", salary + bonus);
+}
+
+function checkExperience() {
+    if (experience >= 5) {
+        console.log("Experienced Employee");
+    } else {
+        console.log("Fresher Employee");
+    }
+}
+
+details();
+totalSalary();
+checkExperience();
