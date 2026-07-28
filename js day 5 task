@@ -1,0 +1,259 @@
+console.log("========== Task 1 - Student Registration ==========");
+
+const studentName = "Chandru R";
+const department = "ECE";
+const cgpa = 8.6;
+const eligibilityStatus = cgpa >= 5 ? "Eligible" : "Not Eligible";
+
+console.log(`Student Name : ${studentName}`);
+console.log(`Department : ${department}`);
+console.log(`CGPA : ${cgpa}`);
+console.log(`Status : ${eligibilityStatus}`);
+
+console.log("\n========== Task 2 - Online Shopping Bill ==========");
+
+const productPrice = 2500;
+const quantity = 3;
+const totalAmount = productPrice * quantity;
+const discountAmount = totalAmount > 5000 ? totalAmount * 0.1 : 0;
+const finalAmount = totalAmount - discountAmount;
+
+console.log(`Total : ${totalAmount}`);
+console.log(`Discount : ${discountAmount}`);
+console.log(`Final Price : ${finalAmount}`);
+
+console.log("\n========== Task 3 - Employee Salary ==========");
+
+const basicSalary = 35000;
+const bonusAmount = 5000;
+const taxAmount = 3000;
+const netSalary = basicSalary + bonusAmount - taxAmount;
+
+console.log(`Basic Salary : ${basicSalary}`);
+console.log(`Bonus : ${bonusAmount}`);
+console.log(`Tax : ${taxAmount}`);
+console.log(`Net Salary : ${netSalary}`);
+
+console.log("\n========== Task 4 - Movie Ticket Booking ==========");
+
+const movieTitle = "AK";
+const ticketRate = 190;
+const numberOfTickets = 5;
+const ticketTotal = ticketRate * numberOfTickets;
+
+console.log(`Movie : ${movieTitle}`);
+console.log(`Tickets : ${numberOfTickets}`);
+console.log(`Total : ${ticketTotal}`);
+
+console.log("\n========== Task 5 - Login System ==========");
+
+const savedUsername = "admin";
+const savedPassword = "12345";
+const loginUsername = "admin";
+const loginPassword = "12345";
+
+if (loginUsername === savedUsername && loginPassword === savedPassword) {
+  console.log("Login Success");
+} else {
+  console.log("Invalid Username or Password");
+}
+
+console.log("\n========== Task 6 - Electricity Bill ==========");
+
+const consumedUnits = 250;
+let electricityCharge = 0;
+
+if (consumedUnits <= 100) {
+  electricityCharge = consumedUnits * 5;
+} else if (consumedUnits <= 200) {
+  electricityCharge = 100 * 5 + (consumedUnits - 100) * 7;
+} else {
+  electricityCharge = 100 * 5 + 100 * 7 + (consumedUnits - 200) * 10;
+}
+
+console.log(`Units : ${consumedUnits}`);
+console.log(`Total Bill : ₹${electricityCharge}`);
+
+console.log("\n========== Task 7 - Restaurant Order ==========");
+
+const menuItems = ["Dosa", "Idly", "Poori", "Meals"];
+
+console.log(`First Item : ${menuItems[0]}`);
+console.log(`Last Item : ${menuItems[menuItems.length - 1]}`);
+console.log(`Total Items : ${menuItems.length}`);
+
+menuItems.push("Fried Rice");
+
+const revisedMenu = menuItems.filter(item => item !== "Idly");
+console.log("Updated Menu :", revisedMenu);
+
+console.log("\n========== Task 8 - Employee Object ==========");
+
+const employeeDetails = {
+  name: "Ravi",
+  role: "Frontend Developer",
+  salary: 40000
+};
+
+console.log(`Employee Name : ${employeeDetails.name}`);
+console.log(`Role : ${employeeDetails.role}`);
+console.log(`Salary : ${employeeDetails.salary}`);
+
+console.log("\n========== Task 9 - Product Inventory ==========");
+
+const inventoryProducts = ["Mouse", "Keyboard", "Monitor", "CPU", "Speaker"];
+
+for (let index = 0; index < inventoryProducts.length; index++) {
+  console.log(`${index + 1} ${inventoryProducts[index]}`);
+}
+
+console.log("\n========== Task 10 - Function (Area) ==========");
+
+function calculateArea(length, width) {
+  return length * width;
+}
+
+console.log(`Area = ${calculateArea(20, 10)}`);
+
+console.log("\n========== Task 11 - Bank Deposit ==========");
+
+let accountBalance = 5000;
+
+function depositMoney(amount) {
+  accountBalance += amount;
+  return accountBalance;
+}
+
+function withdrawMoney(amount) {
+  accountBalance -= amount;
+  return accountBalance;
+}
+
+console.log(`Current Balance : ${accountBalance}`);
+console.log(`After Deposit 2000 : ${depositMoney(2000)}`);
+console.log(`After Withdraw 1000 : ${withdrawMoney(1000)}`);
+console.log(`Final Balance : ${accountBalance}`);
+
+console.log("\n========== Task 12 - Callback Function ==========");
+
+function addNumbers(firstNumber, secondNumber) {
+  return firstNumber + secondNumber;
+}
+
+function displayCompletion() {
+  console.log("Calculation Completed");
+}
+
+function calculateWithCallback(operation, firstValue, secondValue, callback) {
+  const result = operation(firstValue, secondValue);
+  console.log(result);
+
+  if (callback) {
+    callback();
+  }
+}
+
+calculateWithCallback(addNumbers, 10, 20, displayCompletion);
+
+console.log("\n========== Task 13 - Generator Function ==========");
+
+function* generateCoupons() {
+  yield "WELCOME10";
+  yield "SAVE20";
+  yield "SUPER30";
+  yield "BIG50";
+  yield "MEGA100";
+}
+
+const couponGenerator = generateCoupons();
+
+console.log(couponGenerator.next().value);
+console.log(couponGenerator.next().value);
+console.log(couponGenerator.next().value);
+console.log(couponGenerator.next().value);
+console.log(couponGenerator.next().value);
+
+console.log("\n========== Task 14 - Currying ==========");
+
+function addWithCurrying(firstValue) {
+  return function (secondValue) {
+    return function (thirdValue) {
+      return firstValue + secondValue + thirdValue;
+    };
+  };
+}
+
+console.log(addWithCurrying(10)(20)(30));
+
+console.log("\n========== Task 15 - Spread Operator ==========");
+
+const clientSkills = ["HTML", "CSS", "JS"];
+const serverSkills = ["Node", "Express", "MongoDB"];
+const allSkills = [...clientSkills, ...serverSkills];
+
+console.log(allSkills);
+
+console.log("\n========== Task 16 - Rest Operator ==========");
+
+function sumAllValues(...values) {
+  return values.reduce((sum, value) => sum + value, 0);
+}
+
+console.log(sumAllValues(10, 20, 30, 40, 50));
+
+console.log("\n========== Task 17 - Array Destructuring ==========");
+
+const colors = ["Red", "Blue", "Green", "Yellow"];
+const [firstColor, secondColor, thirdColor, fourthColor] = colors;
+
+console.log(firstColor);
+console.log(secondColor);
+console.log(thirdColor);
+console.log(fourthColor);
+
+console.log("\n========== Task 18 - Object Destructuring ==========");
+
+const userProfile = {
+  name: "Navi",
+  city: "Salem",
+  role: "Developer"
+};
+
+const {
+  name: profileName,
+  city: profileCity,
+  role: profileRole
+} = userProfile;
+
+console.log(profileName);
+console.log(profileCity);
+console.log(profileRole);
+
+console.log("\n========== Task 19 - Shopping Cart ==========");
+
+const shoppingCart = ["Mobile", "Laptop", "Watch"];
+
+console.log("Initial Cart :", shoppingCart);
+
+shoppingCart.push("Headphones");
+console.log("After push('Headphones') :", shoppingCart);
+
+shoppingCart.pop();
+console.log("After pop() :", shoppingCart);
+
+shoppingCart.shift();
+console.log("After shift() :", shoppingCart);
+
+shoppingCart.unshift("Tablet");
+console.log("After unshift('Tablet') :", shoppingCart);
+
+console.log("\n========== Task 20 - Product Search ==========");
+
+const availableProducts = ["Laptop", "Mouse", "Keyboard", "Monitor", "Speaker"];
+const requiredProduct = "Monitor";
+
+if (availableProducts.includes(requiredProduct)) {
+  console.log("Product Available");
+} else {
+  console.log("Out of Stock");
+}
