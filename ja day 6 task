@@ -1,0 +1,187 @@
+// Task 1 - Salary Payment System
+
+function salaryPaymentSystem() {
+  const staffName = "Chandru";
+  const designation = "Software Developer";
+  const basicSalary = 45000;
+  const bonusAmount = 5000;
+  const paymentDate = new Date();
+
+  paymentDate.setFullYear(2026);
+  paymentDate.setMonth(7);
+  paymentDate.setDate(1);
+  paymentDate.setHours(0);
+  paymentDate.setMinutes(0);
+  paymentDate.setSeconds(0);
+
+  const netSalary = basicSalary + bonusAmount;
+
+  console.log("Staff Name : " + staffName);
+  console.log("Designation : " + designation);
+  console.log("Basic Salary : " + basicSalary);
+  console.log("Bonus Amount : " + bonusAmount);
+  console.log("Net Salary : " + netSalary);
+  console.log("Payment Year : " + paymentDate.getFullYear());
+  console.log("Payment Month : " + (paymentDate.getMonth() + 1));
+  console.log("Payment Date : " + paymentDate.getDate());
+  console.log("Payment Day : " + paymentDate.getDay());
+  console.log("Payment Hours : " + paymentDate.getHours());
+  console.log("Payment Minutes : " + paymentDate.getMinutes());
+  console.log("Payment Seconds : " + paymentDate.getSeconds());
+  console.log("Salary Credited");
+}
+
+// Task 2 - Course Enrollment System
+
+function courseEnrollmentSystem() {
+  const learnerName = "Chandru";
+  const courseName = "Full Stack Development";
+  const courseFee = 12000;
+  const enrollmentDate = new Date();
+
+  enrollmentDate.setFullYear(2026);
+  enrollmentDate.setMonth(7);
+  enrollmentDate.setDate(3);
+  enrollmentDate.setHours(16);
+  enrollmentDate.setMinutes(0);
+  enrollmentDate.setSeconds(0);
+
+  console.log("Learner Name : " + learnerName);
+  console.log("Course Name : " + courseName);
+  console.log("Course Fee : " + courseFee);
+  console.log("Enrollment Year : " + enrollmentDate.getFullYear());
+  console.log("Enrollment Month : " + (enrollmentDate.getMonth() + 1));
+  console.log("Enrollment Date : " + enrollmentDate.getDate());
+  console.log("Enrollment Day : " + enrollmentDate.getDay());
+  console.log("Enrollment Hours : " + enrollmentDate.getHours());
+  console.log("Enrollment Minutes : " + enrollmentDate.getMinutes());
+  console.log("Enrollment Seconds : " + enrollmentDate.getSeconds());
+  console.log("Course Enrollment Successful");
+}
+
+// Task 2 - Hotel Checkout System
+
+function hotelCheckoutSystem() {
+  const guestName = "Chandru";
+  const roomNumber = 204;
+  const nightsStayed = 3;
+  const ratePerNight = 2500;
+  const checkoutDate = new Date();
+
+  checkoutDate.setFullYear(2026);
+  checkoutDate.setMonth(9);
+  checkoutDate.setDate(13);
+  checkoutDate.setHours(12);
+  checkoutDate.setMinutes(0);
+  checkoutDate.setSeconds(0);
+
+  const totalCharge = nightsStayed * ratePerNight;
+
+  console.log("Guest Name : " + guestName);
+  console.log("Room Number : " + roomNumber);
+  console.log("Nights Stayed : " + nightsStayed);
+  console.log("Rate Per Night : " + ratePerNight);
+  console.log("Total Charge : " + totalCharge);
+  console.log("Checkout Year : " + checkoutDate.getFullYear());
+  console.log("Checkout Month : " + (checkoutDate.getMonth() + 1));
+  console.log("Checkout Date : " + checkoutDate.getDate());
+  console.log("Checkout Day : " + checkoutDate.getDay());
+  console.log("Checkout Hours : " + checkoutDate.getHours());
+  console.log("Checkout Minutes : " + checkoutDate.getMinutes());
+  console.log("Checkout Seconds : " + checkoutDate.getSeconds());
+  console.log("Checkout Completed");
+}
+
+// Task 3 - Concert Ticket Booking System
+
+function concertTicketBookingSystem() {
+  const attendeeName = "Chandru";
+  const concertName = "Rock Night Live";
+  const ticketPrice = 999;
+  const ticketCount = 2;
+  const concertDate = new Date();
+
+  concertDate.setFullYear(2026);
+  concertDate.setMonth(10);
+  concertDate.setDate(22);
+  concertDate.setHours(19);
+  concertDate.setMinutes(0);
+  concertDate.setSeconds(0);
+
+  const totalAmount = ticketPrice * ticketCount;
+
+  console.log("Attendee Name : " + attendeeName);
+  console.log("Concert Name : " + concertName);
+  console.log("Ticket Price : " + ticketPrice);
+  console.log("Number of Tickets : " + ticketCount);
+  console.log("Total Amount : " + totalAmount);
+  console.log("Concert Year : " + concertDate.getFullYear());
+  console.log("Concert Month : " + (concertDate.getMonth() + 1));
+  console.log("Concert Date : " + concertDate.getDate());
+  console.log("Concert Day : " + concertDate.getDay());
+  console.log("Concert Hours : " + concertDate.getHours());
+  console.log("Concert Minutes : " + concertDate.getMinutes());
+  console.log("Concert Seconds : " + concertDate.getSeconds());
+  console.log("Concert Tickets Booked");
+}
+
+// Task 4 - Loan EMI Payment System
+
+function loanEmiPaymentSystem() {
+  const borrowerName = "Chandru";
+  const loanAmount = 200000;
+  const emiAmount = 8500;
+  const emiDueDate = new Date();
+
+  emiDueDate.setFullYear(2026);
+  emiDueDate.setMonth(8);
+  emiDueDate.setDate(5);
+  emiDueDate.setHours(0);
+  emiDueDate.setMinutes(0);
+  emiDueDate.setSeconds(0);
+
+  console.log("Borrower Name : " + borrowerName);
+  console.log("Loan Amount : " + loanAmount);
+  console.log("EMI Amount : " + emiAmount);
+  console.log("EMI Due Year : " + emiDueDate.getFullYear());
+  console.log("EMI Due Month : " + (emiDueDate.getMonth() + 1));
+  console.log("EMI Due Date : " + emiDueDate.getDate());
+  console.log("EMI Due Day : " + emiDueDate.getDay());
+  console.log("EMI Due Hours : " + emiDueDate.getHours());
+  console.log("EMI Due Minutes : " + emiDueDate.getMinutes());
+  console.log("EMI Due Seconds : " + emiDueDate.getSeconds());
+  console.log("EMI Payment Recorded");
+}
+
+// Task 5 - Electricity Bill Payment System
+
+function electricityBillPaymentSystem() {
+  const consumerName = "Chandru";
+  const consumerNumber = 78542;
+  const unitsConsumed = 220;
+  const ratePerUnit = 6;
+  const billDate = new Date();
+
+  billDate.setFullYear(2026);
+  billDate.setMonth(7);
+  billDate.setDate(10);
+  billDate.setHours(18);
+  billDate.setMinutes(30);
+  billDate.setSeconds(0);
+
+  const totalBillAmount = unitsConsumed * ratePerUnit;
+
+  console.log("Consumer Name : " + consumerName);
+  console.log("Consumer Number : " + consumerNumber);
+  console.log("Units Consumed : " + unitsConsumed);
+  console.log("Rate Per Unit : " + ratePerUnit);
+  console.log("Total Bill Amount : " + totalBillAmount);
+  console.log("Bill Year : " + billDate.getFullYear());
+  console.log("Bill Month : " + (billDate.getMonth() + 1));
+  console.log("Bill Date : " + billDate.getDate());
+  console.log("Bill Day : " + billDate.getDay());
+  console.log("Bill Hours : " + billDate.getHours());
+  console.log("Bill Minutes : " + billDate.getMinutes());
+  console.log("Bill Seconds : " + billDate.getSeconds());
+  console.log("Bill Payment Successful");
+}
