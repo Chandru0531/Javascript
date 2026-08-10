@@ -1,0 +1,347 @@
+ // 1. Student Registration (Variables + Objects)
+
+let studentFullName = "chandru R";
+let studentAge = 27;
+let studentDept = "Computer Science";
+let studentCourseFee = 45000;
+
+console.log("Name:", studentFullName);
+console.log("Age:", studentAge);
+console.log("Department:", studentDept);
+console.log("Course Fee:", studentCourseFee);
+
+if (studentAge >= 18) {
+  console.log("Eligible");
+} else {
+  console.log("Not Eligible");
+}
+
+
+
+ // 2. Employee Salary Calculator (Functions)
+
+function computeSalary(basicPay, bonusAmount, deductionAmount) {
+  let netSalary = basicPay + bonusAmount - deductionAmount;
+  return netSalary;
+}
+
+let finalSalary = computeSalary(30000, 5000, 2000);
+console.log("Total Salary:", finalSalary);
+
+
+
+ // 3. Shopping Cart (Array)
+
+let cartItems = ["Laptop", "Mouse", "Keyboard", "Headphone"];
+
+// Add one product
+cartItems.push("Webcam");
+
+// Remove last product
+cartItems.pop();
+
+// Display total products
+console.log("Total Products:", cartItems.length);
+
+// First and last product
+console.log("First Product:", cartItems[0]);
+console.log("Last Product:", cartItems[cartItems.length - 1]);
+
+
+
+ // 4. Login Validation (If Else)
+
+let storedUser = "admin";
+let storedPass = "12345";
+
+let enteredUser = "admin";
+let enteredPass = "12345";
+
+if (enteredUser === storedUser && enteredPass === storedPass) {
+  console.log("Login Success");
+} else {
+  console.log("Invalid Username or Password");
+}
+
+
+
+ // 5. Movie Ticket Booking (Ternary)
+
+let visitorAge = 17;
+
+let bookingStatus = visitorAge >= 18 ? "Eligible" : "Not Eligible";
+console.log(bookingStatus);
+
+
+
+  // 6. Employee Search (Array + Find)
+
+let employeeList = [
+  { name: "Chandru R", salary: 25000 },
+  { name: "Sree", salary: 40000 },
+  { name: "kirba", salary: 55000 }
+];
+
+let foundEmployee = employeeList.find(emp => emp.name === "Chandru R");
+console.log(foundEmployee);
+
+
+
+ // 7. Product Filter (Filter)
+
+let storeProducts = [
+  { productName: "Pen", price: 20 },
+  { productName: "Bag", price: 800 },
+  { productName: "Bottle", price: 300 },
+  { productName: "Shoes", price: 1500 }
+];
+
+let cheapProducts = storeProducts.filter(item => item.price < 500);
+console.log(cheapProducts);
+
+
+
+ // 8. Student Marks (Map)
+
+let originalMarks = [45, 56, 67, 89];
+
+let graceMarks = originalMarks.map(mark => mark + 5);
+console.log("New Marks:", graceMarks);
+
+
+
+ // 9. Attendance Checker (Every)
+
+let examScores = [90, 85, 70, 65];
+
+let allAbove50 = examScores.every(score => score > 50);
+console.log(allAbove50);
+
+
+
+ // 10. OTP Generator (Math + String)
+
+function generateOTP() {
+  let otpValue = Math.floor(100000 + Math.random() * 900000);
+  return otpValue.toString();
+}
+
+console.log("OTP:", generateOTP());
+
+
+
+ // 11. Password Strength Checker (String)
+
+function checkPasswordStrength(inputPassword) {
+  let hasMinLength = inputPassword.length >= 8;
+  let hasDigit = /[0-9]/.test(inputPassword);
+  let hasUpperCase = /[A-Z]/.test(inputPassword);
+  let hasSpecialChar = /[!@#$%^&*(),.?":{}|<>]/.test(inputPassword);
+
+  if (hasMinLength && hasDigit && hasUpperCase && hasSpecialChar) {
+    return "Strong Password";
+  } else {
+    return "Weak Password";
+  }
+}
+
+console.log(checkPasswordStrength("Abc@1234"));
+
+
+
+ // 12. Product Search (Includes)
+
+let catalogItems = ["Laptop", "Mobile", "Watch", "Camera"];
+
+let searchTerm = "Mobile";
+
+if (catalogItems.includes(searchTerm)) {
+  console.log("Available");
+} else {
+  console.log("Not Available");
+}
+
+
+
+ // 13. Current Digital Clock (Date + setInterval)
+
+function showDigitalClock() {
+  let currentTime = new Date();
+  let clockText = currentTime.toLocaleTimeString();
+  console.log(clockText);
+}
+
+setInterval(showDigitalClock, 1000);
+
+
+
+ // 14. Countdown Timer
+
+let countdownValue = 10;
+
+let countdownTimer = setInterval(() => {
+  console.log(countdownValue);
+  countdownValue--;
+
+  if (countdownValue < 0) {
+    clearInterval(countdownTimer);
+  }
+}, 1000);
+
+
+ // 15. Fake API Product Viewer (Fetch API)
+
+async function loadProductsFromAPI() {
+  try {
+    let apiResponse = await fetch("https://fakestoreapi.com/products");
+    let productData = await apiResponse.json();
+
+    productData.forEach(prod => {
+      console.log("Image:", prod.image);
+      console.log("Name:", prod.title);
+      console.log("Price:", prod.price);
+      console.log("-----------------------");
+    });
+  } catch (apiError) {
+    console.log("Error fetching products:", apiError);
+  }
+}
+
+loadProductsFromAPI();
+
+
+
+ // 16. Employee Dashboard (Reduce)
+
+let staffMembers = [
+  { staffName: "chandru R", pay: 30000 },
+  { staffName: "Sree", pay: 45000 },
+  { staffName: "Kiruba", pay: 60000 }
+];
+
+let sumOfSalaries = staffMembers.reduce((acc, cur) => acc + cur.pay, 0);
+let averageSalary = sumOfSalaries / staffMembers.length;
+let topSalary = staffMembers.reduce((max, cur) => (cur.pay > max.pay ? cur : max));
+
+console.log("Total Salary:", sumOfSalaries);
+console.log("Average Salary:", averageSalary);
+console.log("Highest Salary:", topSalary);
+
+
+
+ // 17. Online Food Order
+
+let foodMenu = ["Pizza", "Burger", "Shawarma", "Fries"];
+let orderCart = [];
+
+function addFoodItem(itemName) {
+  orderCart.push(itemName);
+}
+
+function removeFoodItem(itemName) {
+  orderCart = orderCart.filter(food => food !== itemName);
+}
+
+addFoodItem("Pizza");
+addFoodItem("Fries");
+removeFoodItem("Fries");
+
+console.log("Total Items:", orderCart.length);
+console.log("Bill:", orderCart);
+
+
+
+ // 18. Bank Account
+
+let bankAccount = {
+  holderName: "chandru R",
+  accountBalance: 100000,
+
+  deposit(depositAmount) {
+    this.accountBalance += depositAmount;
+    console.log("Deposited:", depositAmount);
+  },
+
+  withdraw(withdrawAmount) {
+    if (withdrawAmount <= this.accountBalance) {
+      this.accountBalance -= withdrawAmount;
+      console.log("Withdrawn:", withdrawAmount);
+    } else {
+      console.log("Insufficient Balance");
+    }
+  },
+
+  checkBalance() {
+    console.log("Current Balance:", this.accountBalance);
+  }
+};
+
+bankAccount.deposit(50000);
+bankAccount.withdraw(2000);
+bankAccount.checkBalance();
+
+
+
+// 19. To-Do List
+
+let taskList = [];
+
+function addTask(taskText) {
+  taskList.push({ id: Date.now(), task: taskText });
+}
+
+function deleteTask(taskId) {
+  taskList = taskList.filter(t => t.id !== taskId);
+}
+
+function updateTask(taskId, newText) {
+  let targetTask = taskList.find(t => t.id === taskId);
+  if (targetTask) {
+    targetTask.task = newText;
+  }
+}
+
+function showTasks() {
+  console.log(taskList);
+}
+
+addTask("Buy groceries");
+addTask("Clean room");
+showTasks();
+
+
+
+ // 20. Mini E-Commerce Product Management
+
+let inventoryList = [
+  { itemName: "Mixer", itemPrice: 2500, itemCategory: "Appliances", itemStock: 10 },
+  { itemName: "Fan", itemPrice: 1800, itemCategory: "Appliances", itemStock: 15 },
+  { itemName: "Notebook", itemPrice: 50, itemCategory: "Stationery", itemStock: 100 }
+];
+
+function addInventoryItem(newItem) {
+  inventoryList.push(newItem);
+}
+
+function searchInventoryItem(searchName) {
+  return inventoryList.find(item => item.itemName === searchName);
+}
+
+function filterByCategory(categoryName) {
+  return inventoryList.filter(item => item.itemCategory === categoryName);
+}
+
+function getTotalStock() {
+  return inventoryList.reduce((sum, item) => sum + item.itemStock, 0);
+}
+
+function getTotalInventoryValue() {
+  return inventoryList.reduce((sum, item) => sum + item.itemPrice * item.itemStock, 0);
+}
+
+addInventoryItem({ itemName: "Kettle", itemPrice: 900, itemCategory: "Appliances", itemStock: 20 });
+
+console.log(searchInventoryItem("Fan"));
+console.log(filterByCategory("Appliances"));
+console.log("Total Stock:", getTotalStock());
+console.log("Total Inventory Value:", getTotalInventoryValue());
