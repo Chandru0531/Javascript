@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  padding: 25px;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+h1 {
+  text-align: center;
+}
+
+#productCardContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.productCardBox {
+  width: 250px;
+  padding: 15px;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.productCardBox img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+
+.productCardBox h3 {
+  font-size: 17px;
+  min-height: 60px;
+}
+
+.productCardBox p {
+  margin: 8px 0;
+}

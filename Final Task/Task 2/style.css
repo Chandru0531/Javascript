@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  padding: 25px;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+h1 {
+  text-align: center;
+}
+
+#descriptionProductContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 20px;
+}
+
+.descriptionProductBox {
+  padding: 18px;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.descriptionProductBox h3 {
+  margin-top: 0;
+  font-size: 17px;
+}
+
+.descriptionProductBox p {
+  line-height: 1.5;
+}

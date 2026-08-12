@@ -245,7 +245,6 @@ function removeFoodItem(itemName) {
 addFoodItem("Pizza");
 addFoodItem("Fries");
 removeFoodItem("Fries");
-
 console.log("Total Items:", orderCart.length);
 console.log("Bill:", orderCart);
 
